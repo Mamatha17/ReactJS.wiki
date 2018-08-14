@@ -4,4 +4,8 @@ Example: If Espoo and Finland are passed as inputs, then the page displays the c
 
 ## # Screens:
 
+![](https://github.com/Mamatha17/ReactJS/blob/master/Home.JPG)
+
+![](https://github.com/Mamatha17/ReactJS/blob/master/Results.JPG)
+
 
